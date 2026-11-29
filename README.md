@@ -7,18 +7,16 @@ The current material is primarily introductory: MATLAB/Octave syntax, variables,
 ## Repository structure
 
 ```text
-numerical-computing/
-├── assignments/
+Numerical-Computing/
+├── University-TPs/
 │   ├── TP01/
 │   │   ├── scripts/       # Exercise scripts for practical work 1
 │   │   └── resources/     # TP1 handouts and reference PDFs
 │   └── TP02/
-│       ├── scripts/       # Exercise scripts for practical work 2
-│       └── resources/     # TP2 handouts and supporting documents
-├── course-notes/          # Structured GNU Octave course notes
-├── experiments/           # Scratch work and standalone experiments
-├── references/            # General course/reference material
-└── visualization/         # Plotting references and visual examples
+│   |   ├── scripts/       # Exercise scripts for practical work 2
+│   |   └── resources/     # TP2 handouts and supporting documents
+|   └── course-notes/      # Structured GNU Octave course notes
+|
 ```
 
 ## Requirements
